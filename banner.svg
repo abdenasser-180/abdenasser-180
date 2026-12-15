@@ -1,16 +1,73 @@
-## Hi there 👋
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-labelledby="t d">
+  <title id="t">Abdenasser</title>
+  <desc id="d">Web developer and cybersecurity student. Animated banner.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050a18"/><stop offset="1" stop-color="#111a44"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/><stop offset=".55" stop-color="#8b5cf6"/><stop offset="1" stop-color="#f472b6"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#22d3ee" stroke-opacity=".12"/>
+    </pattern>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="45"/></filter>
+  </defs>
+  <style>
+    .t{font-family:'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif}
+    .m{font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace}
+    .drift{animation:drift 8s linear infinite}
+    .pulse{animation:pulse 6s ease-in-out infinite}
+    .b{animation-delay:-2s}.c{animation-delay:-4s}
+    .g{font-size:22px;fill:#22d3ee;opacity:0;animation:float 12s linear infinite}
+    .sweep{animation:sweep 8s ease-in-out infinite}
+    .rise{animation:rise 1s cubic-bezier(.2,.7,.2,1) both}
+    .line{transform-box:fill-box;transform-origin:center;animation:grow 1.2s .5s cubic-bezier(.2,.7,.2,1) both}
+    .br{fill:none;stroke:#22d3ee;stroke-opacity:.6;stroke-width:2;stroke-linecap:round}
+    .live{fill:#34d399;animation:blink 1.6s ease-in-out infinite}
+    .caret{animation:blink 1s steps(1) infinite}
+    @keyframes drift{to{transform:translate(40px,40px)}}
+    @keyframes pulse{50%{opacity:.5}}
+    @keyframes float{0%{transform:translateY(0);opacity:0}20%{opacity:.45}80%{opacity:.45}100%{transform:translateY(-400px);opacity:0}}
+    @keyframes sweep{from{transform:translateX(0)}to{transform:translateX(1500px)}}
+    @keyframes rise{from{opacity:0;transform:translateY(30px)}}
+    @keyframes grow{from{transform:scaleX(0)}}
+    @keyframes blink{50%{opacity:.2}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
 
-<!--
-**abdenasser-180/abdenasser-180** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  <rect width="1200" height="340" fill="url(#bg)"/>
+  <g class="drift"><rect x="-40" y="-40" width="1280" height="420" fill="url(#grid)"/></g>
+  <circle class="pulse" cx="220" cy="90" r="150" fill="#22d3ee" opacity=".28" filter="url(#blur)"/>
+  <circle class="pulse b" cx="1000" cy="270" r="170" fill="#8b5cf6" opacity=".30" filter="url(#blur)"/>
+  <circle class="pulse c" cx="620" cy="-20" r="110" fill="#f472b6" opacity=".18" filter="url(#blur)"/>
 
-Here are some ideas to get you started:
+  <g class="m">
+    <text class="g" x="70" y="360">&lt;/&gt;</text>
+    <text class="g" x="200" y="360" style="animation-delay:-4s;animation-duration:14s">{ }</text>
+    <text class="g" x="330" y="360" style="animation-delay:-8s">01</text>
+    <text class="g" x="480" y="360" style="animation-delay:-2s;animation-duration:15s">sudo</text>
+    <text class="g" x="720" y="360" style="animation-delay:-6s">=&gt;</text>
+    <text class="g" x="860" y="360" style="animation-delay:-10s;animation-duration:13s">$_</text>
+    <text class="g" x="990" y="360" style="animation-delay:-3s">0xFF</text>
+    <text class="g" x="1100" y="360" style="animation-delay:-7s;animation-duration:16s">ssh</text>
+  </g>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  <rect class="sweep" x="-300" y="0" width="300" height="340" fill="url(#sheen)"/>
+
+  <path class="br" d="M40 72V40H72"/><path class="br" d="M1160 72V40H1128"/>
+  <path class="br" d="M40 268V300H72"/><path class="br" d="M1160 268V300H1128"/>
+
+  <g class="m">
+    <circle class="live" cx="514" cy="56" r="5"/>
+    <text x="528" y="61" font-size="15" fill="#34d399">Open to collaborate</text>
+  </g>
+
+  <text class="t rise" x="600" y="170" text-anchor="middle" font-size="100" font-weight="800" letter-spacing="-3" fill="url(#ink)">Abdenasser</text>
+  <rect class="line" x="400" y="194" width="400" height="4" rx="2" fill="url(#ink)"/>
+  <text class="t rise" x="600" y="244" text-anchor="middle" font-size="30" font-weight="500" fill="#e2e8f0" style="animation-delay:.8s">Web developer <tspan fill="#22d3ee">+</tspan> Cybersecurity student</text>
+  <text class="m rise" x="600" y="288" text-anchor="middle" font-size="18" fill="#94a3b8" style="animation-delay:1.2s">// early in the journey, building fast<tspan class="caret" fill="#22d3ee">_</tspan></text>
+</svg>
